@@ -1,0 +1,27 @@
+{
+  "name": "adf-to-databricks-marketplace",
+  "description": "Plugin marketplace for ADF-to-Databricks migration skills. Converts Azure Data Factory expressions, triggers, and other components to Databricks equivalents.",
+  "owner": {
+    "name": "birbalin25",
+    "url": "https://github.com/birbalin25"
+  },
+  "metadata": {
+    "version": "1.0.0",
+    "description": "Plugin marketplace for ADF-to-Databricks migration skills. Converts Azure Data Factory expressions, triggers, and other components to Databricks equivalents."
+  },
+  "plugins": [
+    {
+      "name": "adf-to-databricks",
+      "description": "Convert ADF expressions and triggers to Databricks equivalents",
+      "source": "./plugins/adf-to-databricks",
+      "version": "1.0.0",
+      "author": {
+        "name": "birbalin25"
+      },
+      "repository": "https://github.com/birbalin25/adf-to-databricks-plugin",
+      "license": "MIT",
+      "keywords": ["adf", "databricks", "migration", "azure-data-factory"],
+      "category": "development"
+    }
+  ]
+}

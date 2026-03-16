@@ -1,0 +1,13 @@
+{
+  "name": "adf-to-databricks",
+  "version": "1.0.0",
+  "description": "Convert Azure Data Factory (ADF) components to Databricks equivalents. Includes expression translation and trigger-to-schedule conversion skills.",
+  "author": {
+    "name": "birbalin25",
+    "url": "https://github.com/birbalin25"
+  },
+  "repository": "https://github.com/birbalin25/adf-to-databricks-plugin",
+  "license": "MIT",
+  "keywords": ["adf", "databricks", "migration", "azure-data-factory", "etl"],
+  "skills": "./skills/"
+}
