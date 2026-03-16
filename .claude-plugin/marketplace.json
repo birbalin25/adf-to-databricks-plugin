@@ -12,9 +12,9 @@
   "plugins": [
     {
       "name": "adf-to-databricks",
-      "description": "Convert ADF expressions and triggers to Databricks equivalents",
+      "description": "Complete ADF-to-Databricks migration toolkit with 7 skills: ARM parser, pipeline converter, copy converter, dataflow converter, expression translator, trigger converter, and bundle assembler",
       "source": "./plugins/adf-to-databricks",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "author": {
         "name": "birbalin25"
       },

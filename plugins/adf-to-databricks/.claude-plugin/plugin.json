@@ -1,7 +1,7 @@
 {
   "name": "adf-to-databricks",
-  "version": "1.0.0",
-  "description": "Convert Azure Data Factory (ADF) components to Databricks equivalents. Includes expression translation and trigger-to-schedule conversion skills.",
+  "version": "2.0.0",
+  "description": "Complete ADF-to-Databricks migration toolkit. Parse ARM templates, convert pipelines to Workflow YAML, Copy activities to ingestion notebooks, Data Flows to DLT, translate expressions, convert triggers to schedules, and assemble DABs bundles.",
   "author": {
     "name": "birbalin25",
     "url": "https://github.com/birbalin25"
