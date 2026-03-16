@@ -16,27 +16,75 @@ A Claude Code plugin marketplace for migrating Azure Data Factory (ADF) componen
 
 ## Installation
 
-### Step 1: Add the marketplace
+### Step 1: Check existing marketplaces
+
+Run the following to see currently installed marketplaces:
+
+```
+/plugins marketplace list
+```
+
+### Step 2: Add the marketplace
 
 ```
 /plugin marketplace add birbalin25/adf-to-databricks-plugin
 ```
 
-### Step 2: Install the plugin
+Once done, run `/plugins marketplace list` again to verify the new marketplace was added. You should see `adf-to-databricks-marketplace` in the list.
+
+**If error — "marketplace is already installed":**
+```
+/plugin marketplace remove adf-to-databricks-marketplace
+/plugin marketplace add birbalin25/adf-to-databricks-plugin
+```
+
+### Step 3: Install the plugin
+
+Run the following to list all available plugins:
 
 ```
-/plugin install adf-to-databricks@adf-to-databricks-marketplace
+/plugins list
 ```
 
-### Step 3: Enable the plugin
+The `adf-to-databricks` plugin should appear under the **Discover** tab since it is not installed yet. Select `adf-to-databricks`, hit Enter, and you will see installation scope options (user scope, project scope, etc.). Choose your preferred option to proceed with installation.
+
+Once done, run `/plugins list` again. The `adf-to-databricks` plugin should now disappear from the **Discover** tab and appear under the **Installed** tab.
+
+### Step 4: Restart Claude Code session
+
+Exit the current session and start a new one for the plugin to load:
 
 ```
-/plugin enable adf-to-databricks@adf-to-databricks-marketplace
+/exit
 ```
+
+Then start a new session:
+
+```
+claude
+```
+
+### Step 5: Verify skills are available
+
+Run the following to list all available skills:
+
+```
+/skills
+```
+
+You should see all 7 skills listed under the `adf-to-databricks` plugin:
+
+- `adf-to-databricks:adf-arm-parser`
+- `adf-to-databricks:adf-pipeline-converter`
+- `adf-to-databricks:adf-copy-converter`
+- `adf-to-databricks:adf-dataflow-converter`
+- `adf-to-databricks:adf-expression-translator`
+- `adf-to-databricks:adf-trigger-converter`
+- `adf-to-databricks:adf-bundle-assembler`
 
 ## Usage
 
-Once installed, invoke skills with the plugin namespace prefix:
+Invoke skills with the plugin namespace prefix:
 
 ```
 /adf-to-databricks:adf-arm-parser /path/to/ARMTemplateForFactory.json
@@ -92,7 +140,7 @@ Once installed, invoke skills with the plugin namespace prefix:
 /plugin marketplace update
 
 # List installed plugins
-/plugin list
+/plugins list
 
 # Remove the plugin
 /plugin remove adf-to-databricks
